@@ -1,6 +1,6 @@
 # MMDLib and Power Advantage integration
 
-Electric Advantage 3.1 requires MMDLib 2.0.3 and Power Advantage 3.2.
+Electric Advantage 3.2 requires MMDLib 2.1.1 and Power Advantage 3.2.2.
 
 ## Content
 

@@ -144,7 +144,8 @@ public final class XmlMachineGameTests {
         h.assertTrue(be.items.getStackInSlot(0).is(Items.BEEF) && be.items.getStackInSlot(0).getCount() == 3,
             "An Item Intake Port pulls food from a neighbouring chest into the input group");
         var port = new ItemStack(item("item_output_port"));
-        h.assertTrue(port.getCapability(zone.moddev.mc.lib.api.automation.AddonCapabilities.ADDON) != null,
+        h.assertTrue(port.getCapability(zone.moddev.mc.lib.api.automation.AddonCapabilities.ADDON) != null
+                && port.getCapability(zone.moddev.mc.lib.api.automation.AddonCapabilities.TRANSFER) == zone.moddev.mc.electricadvantage.automation.ItemPorts.OUTPUT,
             "Ports are MMDLib automation addons");
         h.succeed();
     }
